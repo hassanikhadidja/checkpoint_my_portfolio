@@ -1,36 +1,233 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+# 🌸 Hassani Khadidja — Developer Portfolio
 
-First, run the development server:
+A modern **personal portfolio website** built with **Next.js and TypeScript** to showcase projects, technical skills, and professional experience.
+
+The portfolio presents selected work, highlights technical expertise, and offers a simple way for collaborators, recruiters, or clients to connect.
+
+---
+
+# ✨ Features
+
+* 🎨 Clean and modern responsive design
+* 🚀 Built with **Next.js App Router**
+* 📱 Fully responsive layout
+* 🧩 Reusable component-based architecture
+* 📂 Featured projects showcase
+* 🛠 Skills & tools section
+* 📬 Contact and social links
+* 🔍 SEO optimized metadata
+* ⚡ Smooth UI transitions
+* 🎯 Simple and maintainable code structure
+
+---
+
+# 🛠 Tech Stack
+
+**Framework**
+
+* Next.js (App Router)
+
+**Language**
+
+* TypeScript
+
+**Frontend**
+
+* React
+
+**Styling**
+
+* CSS with design tokens
+
+**Deployment**
+
+* Vercel (recommended)
+
+---
+
+# 📁 Project Structure
+
+```
+app/
+│
+├── layout.tsx        # Root layout with Navbar and Footer
+├── page.tsx          # Homepage
+├── globals.css       # Global styles and design tokens
+│
+├── about/
+│   └── page.tsx
+│
+├── projects/
+│   └── page.tsx
+│
+├── contact/
+│   └── page.tsx
+│
+└── icon.png
+
+
+components/
+│
+├── Hero.tsx
+├── Navbar.tsx
+├── Footer.tsx
+├── ProjectCard.tsx
+└── SocialLinks.tsx
+
+
+data/
+└── projects.ts       # Featured project data
+
+
+lib/
+└── sendEmail.ts      # Contact form email handler
+
+
+public/
+└── picture.png
+```
+
+---
+
+# 🚀 Getting Started
+
+## 1️⃣ Install dependencies
+
+```bash
+npm install
+```
+
+or
+
+```bash
+yarn
+```
+
+---
+
+## 2️⃣ Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open your browser and visit:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+# 🌐 Environment Variables
 
-To learn more about Next.js, take a look at the following resources:
+Create a `.env.local` file in the root directory:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+NEXT_PUBLIC_SITE_URL=https://yourdomain.com
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This variable is used for:
 
-## Deploy on Vercel
+* OpenGraph metadata
+* SEO configuration
+* Social sharing previews
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# 🎨 Design System
+
+The portfolio uses a **soft pink gradient design system** built with CSS variables and reusable tokens.
+
+### Design principles
+
+* consistent spacing
+* soft shadows
+* clean typography
+* smooth transitions
+* reusable color tokens
+
+### Example token
+
+```
+--pink-500: #ff6eb4;
+```
+
+---
+
+# 🔤 Typography
+
+The design uses a combination of friendly and modern fonts:
+
+| Font          | Usage              |
+| ------------- | ------------------ |
+| **Nunito**    | Body text          |
+| **Pacifico**  | Display / headings |
+| **Quicksand** | UI elements        |
+
+---
+
+# 📸 Main Sections
+
+The homepage includes the following sections:
+
+### Hero Section
+
+Introduction and personal branding.
+
+### Featured Projects
+
+A curated list of highlighted projects.
+
+### Skills & Tools
+
+Technologies and tools used by the developer.
+
+### Contact / Social Links
+
+Links to professional profiles and contact methods.
+
+---
+
+# 📦 Deployment
+
+The recommended deployment platform is:
+
+**Vercel**
+
+### Build the project
+
+```bash
+npm run build
+```
+
+### Start production server
+
+```bash
+npm start
+```
+
+---
+
+# 📬 Contact
+
+If you would like to collaborate or discuss a project, feel free to reach out.
+
+* GitHub
+* LinkedIn
+* Email
+
+More details are available on the **Contact page** of the website.
+
+---
+
+# 📄 License
+
+This project is open source and available under the **MIT License**.
+
+You are free to use, modify, and distribute it.
+
+---
+
+⭐ If you like this project, consider giving it a **star** on GitHub!
